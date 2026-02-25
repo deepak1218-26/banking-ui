@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Simple Banking UI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>💰 My Wallet</h1>
+
+    <div class="balance-card">
+        <h2>Current Balance</h2>
+        <p id="balance">₹0</p>
+    </div>
+
+    <div class="deposit-section">
+        <button class="add-btn" data-amount="500">➕ Add ₹500</button>
+        <button class="add-btn" data-amount="1000">➕ Add ₹1000</button>
+        <button class="add-btn" data-amount="2000">➕ Add ₹2000</button>
+    </div>
+
+    <div class="withdraw-section">
+        <input type="number" id="withdrawAmount" placeholder="Enter amount">
+        <button id="withdrawBtn">Withdraw</button>
+    </div>
+
+    <p id="message"></p>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
